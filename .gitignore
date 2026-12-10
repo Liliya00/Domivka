@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Віртуальні середовища
+.venv/
+venv/
+env/
+
+# Налаштування IDE та macOS
+.idea/
+.vscode/
+.DS_Store
+
+# Конфіденційні налаштування
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Бази даних
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Голосові профілі та кеш моделей
+speaker_profiles/
+tmp_model/
+
+# Датасети
+dataset/
+datasets/
+
+# Результати експериментів
+evaluation_results/
+evaluation_real/
+decision_evaluation_results/
+decision_evaluation_real/
+behavior_report.txt
+prediction_report.txt
+
+# Журнали
+*.log
